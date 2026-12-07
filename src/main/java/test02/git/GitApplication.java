@@ -8,6 +8,8 @@ public class GitApplication {
 
 	public static void main(String[] args) {
                 int x=123;
+		        char c='A';
+		        String s="Thaheer";
 		SpringApplication.run(GitApplication.class, args);
 	}
 
