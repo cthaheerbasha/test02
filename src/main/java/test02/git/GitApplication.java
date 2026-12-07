@@ -10,6 +10,7 @@ public class GitApplication {
                 int x=123;
 		        char c='A';
 		        String s="Thaheer";
+		        char ch ='x';
 		SpringApplication.run(GitApplication.class, args);
 	}
 
