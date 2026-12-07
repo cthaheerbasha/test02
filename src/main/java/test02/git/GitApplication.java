@@ -10,6 +10,7 @@ public class GitApplication {
                 int x=123;
 		        char c='A';
 		        String s="Thaheer";
+                        boolean isSub=true;
 		SpringApplication.run(GitApplication.class, args);
 	}
 
